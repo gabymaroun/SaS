@@ -1,0 +1,73 @@
+                                            Histogramme des sommes simul�es        04:54 Sunday, December 27, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  Y
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                    224.5    Sum Observations         22450
+                            Std Deviation      73.5345037    Variance            5407.32323
+                            Skewness           -0.1986129    Kurtosis            0.22765275
+                            Uncorrected SS        5575350    Corrected SS            535325
+                            Coeff Variation    32.7547901    Std Error Mean      7.35345037
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     224.5000     Std Deviation           73.53450
+                                 Median   230.0000     Variance                    5407
+                                 Mode     215.0000     Range                  395.00000
+                                                       Interquartile Range     92.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  30.52989    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.990756    Pr < W       0.7255
+                              Kolmogorov-Smirnov    D     0.068603    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.057507    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.359756    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         420.0
+                                                 99%              407.5
+                                                 95%              332.5
+                                                 90%              315.0
+                                                 75% Q3           275.0
+                                                 50% Median       230.0
+                                                 25% Q1           182.5
+                                                 10%              122.5
+                                                 5%                90.0
+                                                 1%                42.5
+                                                 0% Min            25.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             25       51          335       98
+                                             60       41          340       22
+                                             70       65          355       43
+                                             75       77          395       21
+                                             90       25          420       19
+

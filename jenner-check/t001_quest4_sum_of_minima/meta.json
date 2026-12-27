@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_quest4_sum_of_minima",
+  "source_file": "Projet Final.sas",
+  "source_blob_sha": "1d48418fe77c8d27ac656214aca9571e6fbb4ca4",
+  "source_commit": "819ec0a3c0ae741c4e029c6079bcd75ffb515298",
+  "notes": "quest4: 1000 sums of 100 minima of two dice, histogram, normality test, plots. Unmodified. Random draws are unseeded; only stable log lines are pinned."
+}

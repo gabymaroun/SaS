@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_quest7_payoff_distribution",
+  "source_file": "Projet Final.sas",
+  "source_blob_sha": "1d48418fe77c8d27ac656214aca9571e6fbb4ca4",
+  "source_commit": "819ec0a3c0ae741c4e029c6079bcd75ffb515298",
+  "notes": "quest7: payoff Y by minimum of two dice for d=15 and d=200, PROC UNIVARIATE. Unmodified. Random draws are unseeded; only stable log lines are pinned."
+}
