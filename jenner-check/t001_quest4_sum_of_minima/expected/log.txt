@@ -1,0 +1,70 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*quest4*/
+4          Data Simulation;
+5          	res=1000;
+6          	Do i=1 to res;
+7          	X=0;
+8          		do j=1 to 100;
+9          		E1=int(6*ranuni(0)+1);
+10         		E2=int(6*ranuni(0)+1);
+11         		X=X+min(E1,E2);
+12         		end;
+13         	 output;
+14         	end;
+15         run;
+
+NOTE: The data set WORK.SIMULATION has 1000 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+16         proc gchart data=Simulation;
+17         	title"Histogramme des sommes simul�es";
+18         	vbar X/space=0;
+19         run;
+20         proc Univariate normaltest data=Simulation;
+NOTE: PROCEDURE GCHART used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+21          Var X;
+22         run;
+NOTE: There were 100 observations read from the data set WORK.SIMULATION.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23         Symbol i=rl ci=blue value=dot cv=red h=0.1cm;
+24         proc gplot data=Simulation;
+25         	title "Une repr�sentation graphique de r�gressions lin�aires courantes des 1000 valeurs X";
+26         	plot x*i ;
+27         run;
+28         Symbol1 i=join ci=blue value=dot cv=red h=0.2cm;
+29         proc gplot data=simulation;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+30         	title "Une repr�sentation graphique des 1000 valeurs X";
+31         	plot x*i/ cvref=blue lvref=20 frame;
+32         run;
+33         proc print data=Simulation;
+NOTE: PROCEDURE GPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+34         run;
+
+NOTE: There were 100 observations read from the data set WORK.SIMULATION.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
